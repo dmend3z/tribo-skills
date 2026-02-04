@@ -1,853 +1,515 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "tribo-skills",
+  "version": "1.0.0",
+  "description": "84 marketing skills for Claude Code - copywriting, funnels, email, SEO, and more",
   "owner": {
     "name": "Daniel Mendes"
-  },
-  "metadata": {
-    "description": "84 marketing skills for Claude Code - copywriting, funnels, email, SEO, and more",
-    "version": "1.0.0",
-    "pluginRoot": "./plugins"
   },
   "plugins": [
     {
       "name": "ab-split-test-engineering",
-      "source": "ab-split-test-engineering",
       "description": "A comprehensive skill for A/B split test engineering, following Neil Patel's methodology. It covers test prioritization (ICE scoring), statistical significance, sample size, hypothesis formation, variable isolation, multivariate vs. A/B decisions, test documentation, and conversion lift calculation. Use this skill to optimize web pages, ads, and emails for higher conversion rates.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "ab-split-test-engineering"]
-    }
-,
+      "source": "./plugins/ab-split-test-engineering",
+      "category": "productivity"
+    },
     {
       "name": "accelerating-prospect-outreach",
-      "source": "accelerating-prospect-outreach",
       "description": "Crafts hyper-personalized, multi-channel outreach sequences that spark genuine conversations and build relationships. Use this skill to design bespoke outreach strategies for connecting with potential clients.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "accelerating-prospect-outreach"]
-    }
-,
+      "source": "./plugins/accelerating-prospect-outreach",
+      "category": "productivity"
+    },
     {
       "name": "account-based-marketing-abm",
-      "source": "account-based-marketing-abm",
       "description": "This skill enables Claude to act as an Account-Based Marketing (ABM) specialist. Use it to develop and execute ABM strategies, including creating Ideal Customer Profiles (ICPs), building tiered account lists, aligning sales and marketing, and personalizing content. Trigger with keywords like 'ABM', 'account-based marketing', 'ICP', or 'target accounts'.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "account-based-marketing-abm"]
-    }
-,
+      "source": "./plugins/account-based-marketing-abm",
+      "category": "productivity"
+    },
     {
       "name": "advertorial-writing",
-      "source": "advertorial-writing",
       "description": "This skill enables the creation of high-converting advertorials. It focuses on platform compliance (Taboola, Outbrain, Facebook), matching editorial voice, and using story-based pre-framing to engage readers and drive action. Ideal for native advertising campaigns.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "advertorial-writing"]
-    }
-,
+      "source": "./plugins/advertorial-writing",
+      "category": "productivity"
+    },
     {
       "name": "affiliate-leaderboards",
-      "source": "affiliate-leaderboards",
       "description": "This skill helps create and manage affiliate leaderboards to gamify affiliate promotions, increase competition, and drive sales. Use it for designing leaderboards, structuring prizes, and motivating affiliates.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "affiliate-leaderboards"]
-    }
-,
+      "source": "./plugins/affiliate-leaderboards",
+      "category": "productivity"
+    },
     {
       "name": "affiliate-marketing",
-      "source": "affiliate-marketing",
       "description": "This skill enables Claude to act as an affiliate marketing specialist. It should be used when a user asks for help with affiliate marketing strategies, content creation, or audience building. Trigger keywords include \"affiliate marketing,\" \"promote products,\" \"earn commissions,\" and \"product reviews.\"",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "affiliate-marketing"]
-    }
-,
+      "source": "./plugins/affiliate-marketing",
+      "category": "productivity"
+    },
     {
       "name": "affiliate-motivation-and-training",
-      "source": "affiliate-motivation-and-training",
       "description": "This skill equips the agent to motivate and train affiliate partners effectively. It should be used for tasks like creating weekly updates, sharing success stories, developing training modules, writing personal outreach scripts, planning reactivation campaigns, and designing performance coaching and incentive programs.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "affiliate-motivation-and-training"]
-    }
-,
+      "source": "./plugins/affiliate-motivation-and-training",
+      "category": "productivity"
+    },
     {
       "name": "affiliate-onboarding",
-      "source": "affiliate-onboarding",
       "description": "This skill guides users in setting up a robust affiliate onboarding system. It covers welcome sequences, swipe file creation, training curriculum, compliance guidelines, resource library setup, first promotion guidance, and communication templates to transform new affiliates into high-performing partners.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "affiliate-onboarding"]
-    }
-,
+      "source": "./plugins/affiliate-onboarding",
+      "category": "productivity"
+    },
     {
       "name": "ai-automation-marketing",
-      "source": "ai-automation-marketing",
       "description": "A skill for leveraging AI and automation in marketing. Use this skill to brainstorm content, automate workflows, optimize SEO, and manage advertising campaigns. Trigger keywords: AI marketing, marketing automation, content creation, SEO optimization.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "ai-automation-marketing"]
-    }
-,
+      "source": "./plugins/ai-automation-marketing",
+      "category": "productivity"
+    },
     {
       "name": "analytics-measurement",
-      "source": "analytics-measurement",
       "description": "This skill helps you define, measure, and analyze your marketing performance. Use it when you need to set goals, track conversions, and make data-driven decisions to improve your marketing ROI.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "analytics-measurement"]
-    }
-,
+      "source": "./plugins/analytics-measurement",
+      "category": "productivity"
+    },
     {
       "name": "behavioral-email-sequencing",
-      "source": "behavioral-email-sequencing",
       "description": "This skill implements Frank Kern's Behavioral Dynamic Response to create powerful, automated email sequences that adapt to user behavior. It enables agents to identify triggers, map branching logic, score lead behavior, and deploy re-engagement campaigns to guide prospects toward conversion with personalized, story-driven content.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "behavioral-email-sequencing"]
-    }
-,
+      "source": "./plugins/behavioral-email-sequencing",
+      "category": "productivity"
+    },
     {
       "name": "big-idea-development",
-      "source": "big-idea-development",
       "description": "\"This skill develops a powerful marketing message using Todd Brown's E5 methodology. It guides users through market sophistication analysis, unique mechanism discovery, and creating a compelling big idea for their campaign. Use when you need to craft a unique and persuasive marketing angle. Keywords: big idea, marketing message, E5 methodology, unique mechanism, value proposition.\"",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "big-idea-development"]
-    }
-,
+      "source": "./plugins/big-idea-development",
+      "category": "productivity"
+    },
     {
       "name": "brand-management",
-      "source": "brand-management",
       "description": "This skill transforms Claude into a brand management specialist. It helps develop and maintain a strong brand identity, manage online reputation, and create high-quality, personalized content. Use this skill when you need to build, manage, or protect a brand's reputation and image.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "brand-management"]
-    }
-,
+      "source": "./plugins/brand-management",
+      "category": "productivity"
+    },
     {
       "name": "building-prospect-magnets",
-      "source": "building-prospect-magnets",
       "description": "Constructs a high-performance lead generation system to attract and capture ideal customers. Use this skill to design and build a complete lead generation system, including a lead magnet, validation, and a nurturing sequence.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "building-prospect-magnets"]
-    }
-,
+      "source": "./plugins/building-prospect-magnets",
+      "category": "productivity"
+    },
     {
       "name": "challenge-funnel-creation",
-      "source": "challenge-funnel-creation",
       "description": "This skill enables the creation of high-converting 5-day challenge funnels. It covers everything from ideation and content creation to community management and monetization strategies, helping users to generate leads, engage their audience, and drive sales.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "challenge-funnel-creation"]
-    }
-,
+      "source": "./plugins/challenge-funnel-creation",
+      "category": "productivity"
+    },
     {
       "name": "community-building",
-      "source": "community-building",
       "description": "This skill helps you build and manage a thriving online community. Use it when you need to define your community's purpose, create engaging content, foster authentic communication, and empower brand advocates.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "community-building"]
-    }
-,
+      "source": "./plugins/community-building",
+      "category": "productivity"
+    },
     {
       "name": "compliance-legal",
-      "source": "compliance-legal",
       "description": "A skill for ensuring digital marketing practices are compliant with legal and ethical standards. Use when you need to review marketing materials, data handling practices, or advertising campaigns for legal risks.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "compliance-legal"]
-    }
-,
+      "source": "./plugins/compliance-legal",
+      "category": "productivity"
+    },
     {
       "name": "composing-linkedin-stories",
-      "source": "composing-linkedin-stories",
       "description": "Transforms professional experiences into compelling LinkedIn narratives. Use this skill to build a personal brand, generate leads, or attract talent by crafting authentic and engaging stories for your LinkedIn audience.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "composing-linkedin-stories"]
-    }
-,
+      "source": "./plugins/composing-linkedin-stories",
+      "category": "productivity"
+    },
     {
       "name": "constructing-landing-pages",
-      "source": "constructing-landing-pages",
       "description": "\"Builds high-impact landing page narratives that turn visitors into customers. Use this skill to construct a complete messaging framework that connects with your audience on an emotional level and logically guides them toward a single, desired action.\"",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "constructing-landing-pages"]
-    }
-,
+      "source": "./plugins/constructing-landing-pages",
+      "category": "productivity"
+    },
     {
       "name": "content-marketing",
-      "source": "content-marketing",
       "description": "This skill helps users create and execute a content marketing strategy. It should be used when a user wants to attract and retain an audience by creating and distributing valuable, relevant, and consistent content. Trigger keywords include content marketing, content strategy, blog posts, articles, and audience engagement.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "content-marketing"]
-    }
-,
+      "source": "./plugins/content-marketing",
+      "category": "productivity"
+    },
     {
       "name": "content-platforms",
-      "source": "content-platforms",
       "description": "This skill transforms Claude into a content platform specialist. Use it to develop content strategies, create high-quality content, and analyze performance. Trigger with keywords like 'content strategy', 'content creation', or 'content marketing'.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "content-platforms"]
-    }
-,
+      "source": "./plugins/content-platforms",
+      "category": "productivity"
+    },
     {
       "name": "copywriting",
-      "source": "copywriting",
       "description": "This skill transforms Claude into a world-class direct response copywriter following Todd Brown's Big Idea and Unique Mechanism framework, Gary Halbert's lead types, and Frank Kern's behavioral copy methodology. Use it for sales pages, VSLs, emails, ads, and landing pages. Covers the 6 Types of Leads, fascination formulas, proof stacking, offer creation, and the psychology of persuasion.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "copywriting"]
-    }
-,
+      "source": "./plugins/copywriting",
+      "category": "productivity"
+    },
     {
       "name": "crafting-voice-identity",
-      "source": "crafting-voice-identity",
       "description": "Defines, documents, and deploys a consistent and authentic brand voice. Use when harmonizing brand voice across all customer touchpoints, building trust, or differentiating from competitors.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "crafting-voice-identity"]
-    }
-,
+      "source": "./plugins/crafting-voice-identity",
+      "category": "productivity"
+    },
     {
       "name": "creative-design",
-      "source": "creative-design",
       "description": "This skill enables Claude to act as a creative and design specialist for digital marketing. Use it to develop strong brand identities, create high-quality visuals, run A/B tests, and tell compelling stories. Trigger this skill for tasks involving brand strategy, visual content creation, and creative campaign optimization.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "creative-design"]
-    }
-,
+      "source": "./plugins/creative-design",
+      "category": "productivity"
+    },
     {
       "name": "crm-customer-data",
-      "source": "crm-customer-data",
       "description": "This skill helps you master Customer Relationship Management (CRM) and customer data. Use it to unify customer data, automate marketing and sales, integrate your martech stack, and set strategic goals. Triggers: CRM, customer data, marketing automation, sales automation.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "crm-customer-data"]
-    }
-,
+      "source": "./plugins/crm-customer-data",
+      "category": "productivity"
+    },
     {
       "name": "customer-experience-cx",
-      "source": "customer-experience-cx",
       "description": "This skill helps you improve your digital customer experience (CX) by applying best practices. Use it when you want to analyze and enhance customer journeys, personalize interactions, and build customer loyalty. Trigger keywords: customer experience, CX, customer journey, personalization.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "customer-experience-cx"]
-    }
-,
+      "source": "./plugins/customer-experience-cx",
+      "category": "productivity"
+    },
     {
       "name": "decoding-search-behavior",
-      "source": "decoding-search-behavior",
       "description": "Pinpoints an audience's true search intent to create a strategic content roadmap. Use this skill to understand why an audience is searching, what questions they have, and what content will meet their needs, guiding them from visitor to customer.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "decoding-search-behavior"]
-    }
-,
+      "source": "./plugins/decoding-search-behavior",
+      "category": "productivity"
+    },
     {
       "name": "designing-email-journeys",
-      "source": "designing-email-journeys",
       "description": "\"Builds data-driven email sequences to turn subscribers into loyal customers. Use this skill to create automated email campaigns that nurture leads, onboard new users, and retain existing customers.\"",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "designing-email-journeys"]
-    }
-,
+      "source": "./plugins/designing-email-journeys",
+      "category": "productivity"
+    },
     {
       "name": "direct-response-advertising",
-      "source": "direct-response-advertising",
       "description": "\"This skill transforms Claude into a direct response advertising specialist. Use it to create high-converting campaigns that drive immediate action and maximize ROI. Trigger keywords: direct response, conversion, CTA, landing page.\"",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "direct-response-advertising"]
-    }
-,
+      "source": "./plugins/direct-response-advertising",
+      "category": "productivity"
+    },
     {
       "name": "discovering-market-position",
-      "source": "discovering-market-position",
       "description": "\"This skill helps businesses pinpoint their unique market position and amplify their brand's gravitational pull. Use it when you need to define or refine your market strategy, stand out from competitors, and create a strong connection with your target audience.\"",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "discovering-market-position"]
-    }
-,
+      "source": "./plugins/discovering-market-position",
+      "category": "productivity"
+    },
     {
       "name": "distributing-omnichannel-content",
-      "source": "distributing-omnichannel-content",
       "description": "Repurposes a single piece of content into a suite of assets tailored for every major distribution channel. Use this skill when you want to transform a foundational piece of content (like a blog post, report, or video) into a comprehensive, multi-platform marketing campaign to maximize its reach and impact.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "distributing-omnichannel-content"]
-    }
-,
+      "source": "./plugins/distributing-omnichannel-content",
+      "category": "productivity"
+    },
     {
       "name": "ecommerce-owned-media",
-      "source": "ecommerce-owned-media",
       "description": "This skill transforms Claude into an e-commerce specialist for owned media channels. Use it to optimize online stores, improve SEO, manage email marketing, and increase conversions. Trigger keywords: e-commerce, online store, SEO, email marketing, conversion optimization.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "ecommerce-owned-media"]
-    }
-,
+      "source": "./plugins/ecommerce-owned-media",
+      "category": "productivity"
+    },
     {
       "name": "email-marketing",
-      "source": "email-marketing",
       "description": "This skill transforms Claude into a world-class email marketing specialist following Andre Chaperon's Soap Opera Sequence methodology and Frank Kern's Behavioral Dynamic Response framework. Use it for story-driven email campaigns, automated sequences, behavioral triggers, list building, segmentation, and deliverability optimization. Covers Open Loops, Seinfeld Emails, and intent-based sequencing.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "email-marketing"]
-    }
-,
+      "source": "./plugins/email-marketing",
+      "category": "productivity"
+    },
     {
       "name": "establishing-thought-leadership",
-      "source": "establishing-thought-leadership",
       "description": "Crafts comprehensive, search-optimized pillar content to establish a brand as a definitive authority on a topic. Use when you need to create long-form, evergreen \"pillar pages\" that serve as the cornerstone of a content strategy.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "establishing-thought-leadership"]
-    }
-,
+      "source": "./plugins/establishing-thought-leadership",
+      "category": "productivity"
+    },
     {
       "name": "gaming-metaverse-advertising",
-      "source": "gaming-metaverse-advertising",
       "description": "This skill enables Claude to act as a specialist in gaming and metaverse advertising. It should be used when a user needs to create, manage, or optimize advertising campaigns within gaming environments or metaverse platforms. It is triggered by keywords like 'gaming ads', 'metaverse marketing', 'in-game advertising', 'Roblox', or 'virtual worlds'.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "gaming-metaverse-advertising"]
-    }
-,
+      "source": "./plugins/gaming-metaverse-advertising",
+      "category": "productivity"
+    },
     {
       "name": "growing-subscriber-communities",
-      "source": "growing-subscriber-communities",
       "description": "Cultivates a loyal audience by crafting engaging newsletters that resonate with subscribers and drive action. Use this skill to develop a strategic approach to newsletter content creation, moving beyond generic templates to deliver a valuable experience to your audience.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "growing-subscriber-communities"]
-    }
-,
+      "source": "./plugins/growing-subscriber-communities",
+      "category": "productivity"
+    },
     {
       "name": "growth-marketing-experimentation",
-      "source": "growth-marketing-experimentation",
       "description": "A skill for running growth marketing experiments. Use when a user wants to A/B test, optimize funnels, or build a culture of experimentation. Trigger keywords: growth marketing, A/B testing, multivariate testing, funnel optimization, AARRR.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "growth-marketing-experimentation"]
-    }
-,
+      "source": "./plugins/growth-marketing-experimentation",
+      "category": "productivity"
+    },
     {
       "name": "high-ticket-sales-scripting",
-      "source": "high-ticket-sales-scripting",
       "description": "This skill provides a comprehensive framework for creating and executing high-ticket sales scripts, from initial application to closing the deal. Use it to structure application funnels, discovery calls, and enrollment conversations for premium products or services.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "high-ticket-sales-scripting"]
-    }
-,
+      "source": "./plugins/high-ticket-sales-scripting",
+      "category": "productivity"
+    },
     {
       "name": "identifying-ideal-prospects",
-      "source": "identifying-ideal-prospects",
       "description": "Pinpoints a user's ideal clients and builds a strategic plan to engage them effectively. Use this skill when you need to transform your lead generation from a manual, time-consuming task into a strategic, data-driven process.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "identifying-ideal-prospects"]
-    }
-,
+      "source": "./plugins/identifying-ideal-prospects",
+      "category": "productivity"
+    },
     {
       "name": "industry-specific-marketing",
-      "source": "industry-specific-marketing",
       "description": "This skill enables Claude to act as an industry-specific marketing specialist. Use it to develop marketing strategies tailored to a particular industry, create niche content, and identify high-leverage marketing channels. Trigger with keywords like 'industry marketing', 'niche marketing', or 'specialized marketing plan'.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "industry-specific-marketing"]
-    }
-,
+      "source": "./plugins/industry-specific-marketing",
+      "category": "productivity"
+    },
     {
       "name": "influencer-marketing-paid",
-      "source": "influencer-marketing-paid",
       "description": "This skill helps you create and execute paid influencer marketing campaigns. Use it to identify influencers, develop content strategies, and measure campaign performance.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "influencer-marketing-paid"]
-    }
-,
+      "source": "./plugins/influencer-marketing-paid",
+      "category": "productivity"
+    },
     {
       "name": "launch-sequencing",
-      "source": "launch-sequencing",
       "description": "This skill orchestrates Product Launch Formula (PLF) style launches, guiding users through pre-launch, launch, and post-launch sequences. It helps script content, manage cart open/close, recruit JVs, implement scarcity, and debrief for future improvement. Use for planning and executing a full product launch.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "launch-sequencing"]
-    }
-,
+      "source": "./plugins/launch-sequencing",
+      "category": "productivity"
+    },
     {
       "name": "long-form-sales-letter",
-      "source": "long-form-sales-letter",
       "description": "Marketing skill",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "long-form-sales-letter"]
-    }
-,
+      "source": "./plugins/long-form-sales-letter",
+      "category": "productivity"
+    },
     {
       "name": "loyalty-retention-marketing",
-      "source": "loyalty-retention-marketing",
       "description": "This skill helps users develop and implement loyalty and retention marketing strategies. Use it when you need to create personalized customer experiences, build loyalty programs, or re-engage customers. Trigger keywords: loyalty marketing, customer retention, win-back campaigns.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "loyalty-retention-marketing"]
-    }
-,
+      "source": "./plugins/loyalty-retention-marketing",
+      "category": "productivity"
+    },
     {
       "name": "market-research",
-      "source": "market-research",
       "description": "This skill enables Claude to conduct comprehensive market research, including customer interviews, competitor analysis, and social media listening. Use it to understand customer needs, identify market gaps, and inform marketing strategy.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "market-research"]
-    }
-,
+      "source": "./plugins/market-research",
+      "category": "productivity"
+    },
     {
       "name": "marketing-automation",
-      "source": "marketing-automation",
       "description": "This skill transforms Claude into a marketing automation specialist, capable of designing, implementing, and optimizing automated marketing campaigns. It should be used when a user needs to create a welcome series for new subscribers, recover abandoned carts, nurture leads through the sales funnel, or engage customers post-purchase. Activate this skill when users mention terms like \"marketing automation,\" \"email drip campaign,\" \"lead scoring,\" \"customer journey,\" or \"automated workflows.\"",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "marketing-automation"]
-    }
-,
+      "source": "./plugins/marketing-automation",
+      "category": "productivity"
+    },
     {
       "name": "marketing-campaign-architecture",
-      "source": "marketing-campaign-architecture",
       "description": "This skill transforms Claude into a marketing campaign architect following Todd Brown's E5 CAMP methodology and Big Idea framework. Use it for designing complete campaign messaging, unique mechanism development, market sophistication analysis, and multi-phase campaign sequencing. Covers the E5 Method, Big Marketing Idea, Unique Sales Argument, and campaign messaging architecture.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "marketing-campaign-architecture"]
-    }
-,
+      "source": "./plugins/marketing-campaign-architecture",
+      "category": "productivity"
+    },
     {
       "name": "marketing-technology-martech",
-      "source": "marketing-technology-martech",
       "description": "This skill transforms Claude into a Marketing Technology (MarTech) specialist. Use it to get expert advice on building and optimizing your MarTech stack, selecting the right tools, and implementing best practices for CRM, marketing automation, analytics, and more. Trigger with keywords like 'MarTech', 'marketing automation', 'CRM', 'analytics', or 'marketing tools'.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "marketing-technology-martech"]
-    }
-,
+      "source": "./plugins/marketing-technology-martech",
+      "category": "productivity"
+    },
     {
       "name": "measuring-social-performance",
-      "source": "measuring-social-performance",
       "description": "Translates social media efforts into measurable business growth and actionable insights. Use this skill when you need to analyze social media performance, connect social activities to tangible business outcomes like leads and revenue, and develop a data-driven strategy for optimizing your social media ROI.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "measuring-social-performance"]
-    }
-,
+      "source": "./plugins/measuring-social-performance",
+      "category": "productivity"
+    },
     {
       "name": "media-planning-and-buying",
-      "source": "media-planning-and-buying",
       "description": "\"This skill transforms Claude into a media planning and buying specialist. Use it to create data-driven, cross-channel media plans that maximize ROI. Triggers: media plan, buying strategy, ad campaign, ROI.\"",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "media-planning-and-buying"]
-    }
-,
+      "source": "./plugins/media-planning-and-buying",
+      "category": "productivity"
+    },
     {
       "name": "multiplying-content-assets",
-      "source": "multiplying-content-assets",
       "description": "This skill transforms a core piece of content into a strategic suite of assets for various platforms. Use it when you want to repurpose a blog post, podcast, or case study into a cohesive content campaign to maximize reach and impact.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "multiplying-content-assets"]
-    }
-,
+      "source": "./plugins/multiplying-content-assets",
+      "category": "productivity"
+    },
     {
       "name": "offer-stack-creation",
-      "source": "offer-stack-creation",
       "description": "This skill helps users create irresistible offers using Russell Brunson's Offer Stack methodology. Use this skill to define a core offer, select valuable bonuses, anchor value, justify price, reverse risk, and create urgency.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "offer-stack-creation"]
-    }
-,
+      "source": "./plugins/offer-stack-creation",
+      "category": "productivity"
+    },
     {
       "name": "orchestrating-search-visibility",
-      "source": "orchestrating-search-visibility",
       "description": "Analyzes a piece of content to build a comprehensive, data-driven SEO strategy. Use this skill when you want to improve the search engine performance of a specific URL by aligning it with audience intent, establishing topical authority, and optimizing its technical structure.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "orchestrating-search-visibility"]
-    }
-,
+      "source": "./plugins/orchestrating-search-visibility",
+      "category": "productivity"
+    },
     {
       "name": "organic-search-features",
-      "source": "organic-search-features",
       "description": "This agent helps optimize for organic search features like featured snippets, rich snippets, and local packs to improve search engine visibility. Use this skill to improve your website's performance in Google search results.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "organic-search-features"]
-    }
-,
+      "source": "./plugins/organic-search-features",
+      "category": "productivity"
+    },
     {
       "name": "out-of-home-digital-advertising",
-      "source": "out-of-home-digital-advertising",
       "description": "This skill enables Claude to act as a specialist in Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising, providing strategic guidance and campaign best practices. Use this skill when you need to plan, execute, or optimize DOOH campaigns.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "out-of-home-digital-advertising"]
-    }
-,
+      "source": "./plugins/out-of-home-digital-advertising",
+      "category": "productivity"
+    },
     {
       "name": "paid-media-creative-skills",
-      "source": "paid-media-creative-skills",
       "description": "This skill transforms Claude into a paid media creative specialist, guiding users in developing, testing, and optimizing ad creative for paid media campaigns. Use this skill for tasks involving ad creative, A/B testing, audience targeting, video ads, mobile-first design, and user-generated content.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "paid-media-creative-skills"]
-    }
-,
+      "source": "./plugins/paid-media-creative-skills",
+      "category": "productivity"
+    },
     {
       "name": "perfecting-email-headlines",
-      "source": "perfecting-email-headlines",
       "description": "Analyzes and crafts compelling email subject lines to drive higher engagement. Use this skill to optimize email subject lines for a specific product, service, or message, and to improve open rates by tailoring the message to a target audience.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "perfecting-email-headlines"]
-    }
-,
+      "source": "./plugins/perfecting-email-headlines",
+      "category": "productivity"
+    },
     {
       "name": "planning-marketing-initiatives",
-      "source": "planning-marketing-initiatives",
       "description": "Builds a data-driven, adaptive marketing campaign blueprint tailored to specific business goals. Use when creating a comprehensive marketing strategy for a product, service, or business objective.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "planning-marketing-initiatives"]
-    }
-,
+      "source": "./plugins/planning-marketing-initiatives",
+      "category": "productivity"
+    },
     {
       "name": "podcasting-owned",
-      "source": "podcasting-owned",
       "description": "This skill transforms Claude into a podcasting strategist for owned media. Use it to create, grow, and monetize a podcast. Triggers: podcasting, podcast strategy, start a podcast, grow my podcast.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "podcasting-owned"]
-    }
-,
+      "source": "./plugins/podcasting-owned",
+      "category": "productivity"
+    },
     {
       "name": "product-launch-marketing",
-      "source": "product-launch-marketing",
       "description": "This skill transforms Claude into a product launch specialist following Jeff Walker's Product Launch Formula (PLF) methodology and Frank Kern's Mass Control framework. Use it for seed launches, internal launches, JV launches, and evergreen launches. Covers Pre-Launch Content (PLC), the Sideways Sales Letter, launch sequences, JV recruitment, and post-launch optimization.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "product-launch-marketing"]
-    }
-,
+      "source": "./plugins/product-launch-marketing",
+      "category": "productivity"
+    },
     {
       "name": "programmatic-advertising",
-      "source": "programmatic-advertising",
       "description": "A skill for creating and managing programmatic advertising campaigns. Use when a user wants to improve ad efficiency, targeting, and ROI through automated ad buying. Trigger keywords: programmatic, ad buying, DSP, SSP, ad exchange.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "programmatic-advertising"]
-    }
-,
+      "source": "./plugins/programmatic-advertising",
+      "category": "productivity"
+    },
     {
       "name": "project-management",
-      "source": "project-management",
       "description": "Manages digital marketing projects by planning, executing, and monitoring campaigns to achieve specific goals. Use when you need to manage a project, create a project plan, or track campaign performance.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "project-management"]
-    }
-,
+      "source": "./plugins/project-management",
+      "category": "productivity"
+    },
     {
       "name": "public-relations-pr",
-      "source": "public-relations-pr",
       "description": "This skill transforms Claude into a Public Relations (PR) specialist. Use it to develop PR strategies, craft compelling brand stories, leverage proprietary data for newsworthy content, and build relationships with media and influencers. Triggers: PR, public relations, media outreach, brand story, press release.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "public-relations-pr"]
-    }
-,
+      "source": "./plugins/public-relations-pr",
+      "category": "productivity"
+    },
     {
       "name": "reputation-management",
-      "source": "reputation-management",
       "description": "This skill helps manage and improve a business's online reputation. Use it to handle online reviews, monitor brand mentions, and implement strategies to build a positive brand image. Trigger keywords: reputation management, online reviews, brand monitoring.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "reputation-management"]
-    }
-,
+      "source": "./plugins/reputation-management",
+      "category": "productivity"
+    },
     {
       "name": "researching-competitor-ads",
-      "source": "researching-competitor-ads",
       "description": "This skill analyzes competitor ad strategies, deconstructing their campaigns to provide strategic insights. Use it when you need to understand what's working in your market, improve your ad copy, and discover new creative angles.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "researching-competitor-ads"]
-    }
-,
+      "source": "./plugins/researching-competitor-ads",
+      "category": "productivity"
+    },
     {
       "name": "retail-media-networks",
-      "source": "retail-media-networks",
       "description": "This skill enables Claude to act as a specialist in Retail Media Networks. Use when a user asks for help with advertising on platforms like Amazon Advertising, Walmart Connect, or other retailer websites. It helps with strategy, execution, and optimization of retail media campaigns.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "retail-media-networks"]
-    }
-,
+      "source": "./plugins/retail-media-networks",
+      "category": "productivity"
+    },
     {
       "name": "retargeting-campaign-strategy",
-      "source": "retargeting-campaign-strategy",
       "description": "This skill creates a comprehensive retargeting campaign strategy based on the teachings of Jon Penberthy and Frank Kern. It covers audience segmentation, sequential ad creative, frequency capping, platform tactics, exclusion audiences, and creative fatigue prevention.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "retargeting-campaign-strategy"]
-    }
-,
+      "source": "./plugins/retargeting-campaign-strategy",
+      "category": "productivity"
+    },
     {
       "name": "sales-funnels",
-      "source": "sales-funnels",
       "description": "This skill transforms Claude into a world-class sales funnel architect following Russell Brunson's ClickFunnels methodology and Todd Brown's E5 CAMP framework. Use it for building high-converting funnels including lead gen, tripwire, webinar, VSL, high-ticket application, and backend continuity funnels. Covers the Value Ladder, Perfect Webinar, Hook-Story-Offer, The Stack, and Epiphany Bridge frameworks.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "sales-funnels"]
-    }
-,
+      "source": "./plugins/sales-funnels",
+      "category": "productivity"
+    },
     {
       "name": "scaling-demand-systems",
-      "source": "scaling-demand-systems",
       "description": "Builds a comprehensive, multi-channel demand generation strategy to attract and convert a business's ideal customers. Use this skill when you need to develop a holistic marketing plan, from top-of-funnel awareness to bottom-of-funnel conversion.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "scaling-demand-systems"]
-    }
-,
+      "source": "./plugins/scaling-demand-systems",
+      "category": "productivity"
+    },
     {
       "name": "search-engine-marketing-sem",
-      "source": "search-engine-marketing-sem",
       "description": "This skill enables Claude to act as a Search Engine Marketing (SEM) specialist. Use it to create, manage, and optimize paid search campaigns on platforms like Google Ads and Bing Ads. It is ideal for tasks involving keyword research, ad copywriting, landing page optimization, and campaign analysis.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "search-engine-marketing-sem"]
-    }
-,
+      "source": "./plugins/search-engine-marketing-sem",
+      "category": "productivity"
+    },
     {
       "name": "search-engine-optimization-seo",
-      "source": "search-engine-optimization-seo",
       "description": "This skill transforms Claude into a Search Engine Optimization (SEO) specialist. Use it to develop and implement SEO strategies, including keyword research, content optimization, technical SEO, and link building, to improve website rankings and drive organic traffic. Trigger this skill for tasks related to SEO audits, content creation, and improving search visibility.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "search-engine-optimization-seo"]
-    }
-,
+      "source": "./plugins/search-engine-optimization-seo",
+      "category": "productivity"
+    },
     {
       "name": "sms-mobile-marketing",
-      "source": "sms-mobile-marketing",
       "description": "The SMS & Mobile Marketing skill helps users create and manage effective SMS marketing campaigns. Use this skill to get guidance on compliance, audience segmentation, content personalization, and campaign optimization. Trigger this skill for questions about SMS marketing, mobile marketing, text message campaigns, and subscriber engagement.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "sms-mobile-marketing"]
-    }
-,
+      "source": "./plugins/sms-mobile-marketing",
+      "category": "productivity"
+    },
     {
       "name": "social-media-advertising",
-      "source": "social-media-advertising",
       "description": "This skill transforms Claude into a social media advertising specialist. Use it to create, manage, and optimize social media ad campaigns, develop content strategies, and analyze performance to achieve specific business goals like brand awareness, lead generation, or sales. Trigger this skill for tasks involving Facebook Ads, Instagram advertising, content calendars, and social media ROI.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "social-media-advertising"]
-    }
-,
+      "source": "./plugins/social-media-advertising",
+      "category": "productivity"
+    },
     {
       "name": "social-media-organic",
-      "source": "social-media-organic",
       "description": "This skill transforms Claude into a specialist in organic social media marketing. Use it to develop strategies, create high-quality content, and build an engaged community. Trigger with keywords like 'social media strategy', 'organic marketing', or 'community building'.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "social-media-organic"]
-    }
-,
+      "source": "./plugins/social-media-organic",
+      "category": "productivity"
+    },
     {
       "name": "sponsorships-partnerships",
-      "source": "sponsorships-partnerships",
       "description": "This skill enables Claude to act as a world-class sponsorships and partnerships specialist. It should be used when a user needs to create, manage, or optimize a partnership strategy. Trigger keywords include sponsorship, partnership, collaboration, co-branding, and influencer marketing.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "sponsorships-partnerships"]
-    }
-,
+      "source": "./plugins/sponsorships-partnerships",
+      "category": "productivity"
+    },
     {
       "name": "story-driven-email-campaigns",
-      "source": "story-driven-email-campaigns",
       "description": "This skill creates story-driven email campaigns using Andre Chaperon's Soap Opera Sequence. Use it to write compelling email sequences that build relationships and drive sales through narrative.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "story-driven-email-campaigns"]
-    }
-,
+      "source": "./plugins/story-driven-email-campaigns",
+      "category": "productivity"
+    },
     {
       "name": "tripwire-funnel-optimization",
-      "source": "tripwire-funnel-optimization",
       "description": "This skill optimizes tripwire funnels using Todd Brown's E5 methodology to create irresistible offers, optimize pricing, and design high-converting upsell paths for maximum customer acquisition and profitability.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "tripwire-funnel-optimization"]
-    }
-,
+      "source": "./plugins/tripwire-funnel-optimization",
+      "category": "productivity"
+    },
     {
       "name": "upsell-downsell-scripting",
-      "source": "upsell-downsell-scripting",
       "description": "\"This skill enables the agent to create high-converting upsell and downsell scripts based on Russell Brunson's One-Time Offer (OTO) methodology. Use it to optimize order bumps, structure upsell pages, and implement effective downsell strategies without applying excessive pressure. Triggers: upsell script, downsell strategy, OTO, order bump, thank-you page optimization.\"",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "upsell-downsell-scripting"]
-    }
-,
+      "source": "./plugins/upsell-downsell-scripting",
+      "category": "productivity"
+    },
     {
       "name": "vsl-script-writing",
-      "source": "vsl-script-writing",
       "description": "This skill helps users create high-converting Video Sales Letter (VSL) scripts using Russell Brunson's proven persuasion frameworks. Use this for crafting compelling sales videos for products, services, or courses.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "vsl-script-writing"]
-    }
-,
+      "source": "./plugins/vsl-script-writing",
+      "category": "productivity"
+    },
     {
       "name": "webinar-script-writing",
-      "source": "webinar-script-writing",
       "description": "This skill enables the agent to create high-converting webinar scripts using the frameworks of Jason Fladlien and Jon Penberthy. It covers the entire process from introduction and content structure to offer presentation, objection handling, and closing sequences. Use this skill for webinar script creation, webinar strategy, and improving webinar performance.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "webinar-script-writing"]
-    }
-,
+      "source": "./plugins/webinar-script-writing",
+      "category": "productivity"
+    },
     {
       "name": "webinars-virtual-events",
-      "source": "webinars-virtual-events",
       "description": "This skill transforms Claude into a webinar marketing specialist following Jason Fladlien's One to Many selling methodology and Russell Brunson's Perfect Webinar framework. Use it for webinar scripts, presentation structure, offer presentation, objection handling, and closing techniques. Covers the Perfect Webinar, the Stack, belief-breaking content, and high-converting webinar funnels.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "webinars-virtual-events"]
-    }
-,
+      "source": "./plugins/webinars-virtual-events",
+      "category": "productivity"
+    },
     {
       "name": "website-management",
-      "source": "website-management",
       "description": "Manages all aspects of a website to ensure it is secure, up-to-date, and performing optimally. Use this skill for tasks related to website security, performance, SEO, and maintenance. Trigger keywords: website management, website security, website performance, SEO.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "website-management"]
-    }
-,
+      "source": "./plugins/website-management",
+      "category": "productivity"
+    },
     {
       "name": "word-of-mouth-marketing",
-      "source": "word-of-mouth-marketing",
       "description": "A skill for creating and executing word-of-mouth marketing strategies. Use when you need to generate buzz, encourage customer advocacy, and drive organic growth. Trigger keywords: WOMM, word of mouth, referral marketing, customer advocacy, user-generated content.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "word-of-mouth-marketing"]
-    }
-,
+      "source": "./plugins/word-of-mouth-marketing",
+      "category": "productivity"
+    },
     {
       "name": "writing-conversion-narratives",
-      "source": "writing-conversion-narratives",
       "description": "Crafts persuasive sales narratives that guide customers from first click to final conversion. Use when you need to create a sales page, landing page, or other persuasive copy.",
-      "version": "1.0.0",
-      "author": { "name": "Daniel Mendes" },
-      "license": "MIT",
-      "keywords": ["marketing", "writing-conversion-narratives"]
+      "source": "./plugins/writing-conversion-narratives",
+      "category": "productivity"
     }
-
   ]
 }
