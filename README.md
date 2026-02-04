@@ -19,27 +19,31 @@ claude plugins install sales-funnels@tribo-skills
 claude plugins install email-marketing@tribo-skills
 ```
 
-### Claude Cowork (VS Code / Cursor)
+### Claude Desktop (Cowork)
 
-1. **Abra as configurações do Claude Cowork**
-   - VS Code: `Cmd+Shift+P` → "Claude: Open Settings"
-   - Cursor: `Cmd+,` → Extensions → Claude
+1. **Abra o Claude Desktop** e inicie uma sessão Cowork com seu projeto
 
-2. **Adicione o marketplace**
-
-   No arquivo `settings.json`, adicione:
+2. **Adicione o marketplace** criando/editando o arquivo `~/.claude/settings.json`:
    ```json
    {
-     "claude.marketplaces": [
+     "permissions": {
+       "allow": [],
+       "deny": []
+     },
+     "marketplaces": [
        "https://github.com/dmend3z/tribo-skills"
      ]
    }
    ```
 
-3. **Instale os plugins**
-   - Abra a paleta de comandos (`Cmd+Shift+P`)
-   - Digite "Claude: Install Plugin"
-   - Selecione os plugins desejados do marketplace `tribo-skills`
+3. **Reinicie o Claude Desktop** para carregar o marketplace
+
+4. **Use os skills** digitando `/` no chat para ver a lista ou invoque diretamente:
+   ```
+   /copywriting
+   /sales-funnels
+   /email-marketing
+   ```
 
 ### Instalação Local (para desenvolvimento)
 
@@ -50,33 +54,29 @@ git clone https://github.com/dmend3z/tribo-skills.git
 # Claude Code
 claude plugins marketplace add ./tribo-skills
 claude plugins install *@tribo-skills
+```
 
-# Claude Cowork - adicione no settings.json:
-# "claude.marketplaces": ["./path/to/tribo-skills"]
+Para Claude Desktop, adicione o caminho local no `~/.claude/settings.json`:
+```json
+{
+  "marketplaces": [
+    "/caminho/completo/para/tribo-skills"
+  ]
+}
 ```
 
 ## Como Usar
 
 Após a instalação, invoque os skills com `/nome-do-skill`:
 
-**Claude Code (Terminal)**
-```bash
-/copywriting
-/sales-funnels
-/email-marketing
+```
+/copywriting              → Frameworks de copywriting direto ao ponto
+/sales-funnels            → Criar funis de vendas completos
+/email-marketing          → Sequências de email persuasivas
+/webinar-script-writing   → Scripts para webinars de alta conversão
 ```
 
-**Claude Cowork (VS Code / Cursor)**
-- No chat do Claude, digite `/` para ver a lista de skills disponíveis
-- Selecione o skill desejado ou digite o nome completo
-
-**Exemplos de uso:**
-```
-/copywriting        → Frameworks de copywriting direto ao ponto
-/sales-funnels      → Criar funis de vendas completos
-/email-marketing    → Sequências de email persuasivas
-/webinar-script-writing → Scripts para webinars de alta conversão
-```
+No Claude Desktop (Cowork), digite `/` no chat para ver todos os skills disponíveis.
 
 ## Available Skills
 
@@ -172,8 +172,7 @@ Após a instalação, invoque os skills com `/nome-do-skill`:
 | Plataforma | Suporte |
 |------------|---------|
 | Claude Code (CLI) | ✅ Completo |
-| Claude Cowork (VS Code) | ✅ Completo |
-| Claude Cowork (Cursor) | ✅ Completo |
+| Claude Desktop (Cowork) | ✅ Completo |
 | Claude.ai (Web) | ❌ Não suportado |
 
 ## Contribuindo
