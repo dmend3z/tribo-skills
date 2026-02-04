@@ -1,57 +1,81 @@
 # Tribo Skills
 
-84 marketing skills for Claude Code - copywriting, funnels, email, SEO, and more.
+84 marketing skills para Claude Code e Claude Cowork - copywriting, funnels, email, SEO e mais.
 
-## Installation
+## Instalação
 
-### Install the entire marketplace (recommended)
+### Claude Code (CLI)
 
 ```bash
-# Add the marketplace
-claude plugins marketplace add https://github.com/your-username/tribo-skills
+# Adicionar o marketplace
+claude plugins marketplace add https://github.com/dmend3z/tribo-skills
 
-# Install all plugins
+# Instalar todos os plugins
 claude plugins install *@tribo-skills
-```
 
-### Install individual plugins
-
-```bash
-# Add the marketplace first
-claude plugins marketplace add https://github.com/your-username/tribo-skills
-
-# Install specific plugins
+# Ou instalar plugins específicos
 claude plugins install copywriting@tribo-skills
 claude plugins install sales-funnels@tribo-skills
 claude plugins install email-marketing@tribo-skills
 ```
 
-### Install from local clone
+### Claude Cowork (VS Code / Cursor)
+
+1. **Abra as configurações do Claude Cowork**
+   - VS Code: `Cmd+Shift+P` → "Claude: Open Settings"
+   - Cursor: `Cmd+,` → Extensions → Claude
+
+2. **Adicione o marketplace**
+
+   No arquivo `settings.json`, adicione:
+   ```json
+   {
+     "claude.marketplaces": [
+       "https://github.com/dmend3z/tribo-skills"
+     ]
+   }
+   ```
+
+3. **Instale os plugins**
+   - Abra a paleta de comandos (`Cmd+Shift+P`)
+   - Digite "Claude: Install Plugin"
+   - Selecione os plugins desejados do marketplace `tribo-skills`
+
+### Instalação Local (para desenvolvimento)
 
 ```bash
-# Clone the repository
-git clone https://github.com/your-username/tribo-skills.git
+# Clone o repositório
+git clone https://github.com/dmend3z/tribo-skills.git
 
-# Add the local marketplace
+# Claude Code
 claude plugins marketplace add ./tribo-skills
-
-# Install all plugins
 claude plugins install *@tribo-skills
+
+# Claude Cowork - adicione no settings.json:
+# "claude.marketplaces": ["./path/to/tribo-skills"]
 ```
 
-## Usage
+## Como Usar
 
-After installation, use skills by invoking them with `/skill-name`:
+Após a instalação, invoque os skills com `/nome-do-skill`:
 
+**Claude Code (Terminal)**
 ```bash
-# Start a copywriting session
 /copywriting
-
-# Create a sales funnel
 /sales-funnels
-
-# Write email sequences
 /email-marketing
+```
+
+**Claude Cowork (VS Code / Cursor)**
+- No chat do Claude, digite `/` para ver a lista de skills disponíveis
+- Selecione o skill desejado ou digite o nome completo
+
+**Exemplos de uso:**
+```
+/copywriting        → Frameworks de copywriting direto ao ponto
+/sales-funnels      → Criar funis de vendas completos
+/email-marketing    → Sequências de email persuasivas
+/webinar-script-writing → Scripts para webinars de alta conversão
 ```
 
 ## Available Skills
@@ -143,14 +167,23 @@ After installation, use skills by invoking them with `/skill-name`:
 | | [website-management](plugins/website-management) | Website optimization |
 | | [industry-specific-marketing](plugins/industry-specific-marketing) | Vertical marketing |
 
-## Contributing
+## Compatibilidade
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on adding new skills or improving existing ones.
+| Plataforma | Suporte |
+|------------|---------|
+| Claude Code (CLI) | ✅ Completo |
+| Claude Cowork (VS Code) | ✅ Completo |
+| Claude Cowork (Cursor) | ✅ Completo |
+| Claude.ai (Web) | ❌ Não suportado |
 
-## License
+## Contribuindo
 
-MIT License - see [LICENSE](LICENSE) for details.
+Veja [CONTRIBUTING.md](CONTRIBUTING.md) para diretrizes sobre como adicionar novos skills ou melhorar os existentes.
+
+## Licença
+
+MIT License - veja [LICENSE](LICENSE) para detalhes.
 
 ---
 
-Built by [Daniel Mendes](https://github.com/your-username)
+Criado por [Daniel Mendes](https://github.com/dmend3z)
